@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 238">
+<defs>
+<linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#101526"/><stop offset="1" stop-color="#222555"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#98afff" opacity=".15"/></pattern>
+<g id="chip"><path fill="#465bc3" d="M0 0l94 47v16L0 110l-94-47V47Z"/><path fill="#263379" d="M0 94l94-47v16L0 110Z"/><path fill="#899aff" d="M0 0l94 47L0 94l-94-47Z"/></g>
+</defs>
+<style>
+@media(prefers-reduced-motion:no-preference){#top{animation:float 4s ease-in-out infinite}#cursor{animation:blink 1.2s steps(2) infinite}.wire{animation:flow 4s linear infinite}}
+@keyframes float{50%{transform:translateY(-12px)}}@keyframes blink{50%{opacity:0}}@keyframes flow{to{stroke-dashoffset:-160}}
+</style>
+<rect width="920" height="238" rx="20" fill="url(#sky)"/>
+<rect width="920" height="238" rx="20" fill="url(#grid)"/>
+<g font-family="monospace" fill="#62f5d2"><text x="44" y="58" font-size="19">@mash-alt</text>
+<text x="40" y="140" font-size="78" font-family="sans-serif" font-weight="800" fill="white">Hi, I'm Mash</text>
+<path id="cursor" d="M514 137h38" stroke="#62f5d2" stroke-width="8"/>
+<text x="44" y="192" fill="#d1dcff" font-size="19">Full-stack  /  AI + ML  /  Embedded  /  Security</text></g>
+<g transform="translate(745 32)">
+<path class="wire" d="M-155 180l155-77 160 80M-135 35L0 103l160-80" stroke="#62f5d2" stroke-width="2" stroke-dasharray="8 12" fill="none"/>
+<use href="#chip" y="65"/><use href="#chip" y="34"/>
+<g id="top"><use href="#chip"/><path d="M0 0l94 47L0 94l-94-47Z" fill="#62f5d2"/>
+<path d="M-25 34l-24 12 24 12M25 34l24 12-24 12M11 28l-22 37" fill="none" stroke="#101526" stroke-width="7"/></g></g></svg>

@@ -1,10 +1,14 @@
-# Hi, I'm Mash
-
-**Software developer working across full-stack web, AI and machine learning, embedded systems, and cybersecurity.**
+![Hi, I am Mash. Full-stack, AI and ML, embedded systems and security.](assets/header.svg)
 
 I started in full-stack web development, building interfaces, APIs, and databases. My interest in how software interprets images and interacts with hardware led me into AI, machine learning, and embedded systems. I also explore cybersecurity through networking practice and capture-the-flag challenges.
 
 ## Tech stack
+
+[![Python, PyTorch, OpenCV, FastAPI, TypeScript, React, Next.js, Three.js, Node.js, PostgreSQL, Arduino, C++, Docker and Linux](https://skillicons.dev/icons?i=python,pytorch,opencv,fastapi,ts,react,nextjs,threejs,nodejs,postgres,arduino,cpp,docker,linux&perline=14)](https://skillicons.dev)
+
+<details>
+<summary>Explore my full stack by area</summary>
+
 
 | Area | Tools and technologies |
 | --- | --- |
@@ -19,6 +23,14 @@ I started in full-stack web development, building interfaces, APIs, and database
 | **Agentic engineering** | Claude Code, GitHub Copilot CLI, Codex, MCP, multi-agent orchestration, agent harnesses, guardrails |
 | **Cybersecurity** | Nmap, OpenVPN, capture-the-flag challenges (CTFs) |
 | **Other languages** | C, C++, C#, Java |
+
+</details>
+
+## GitHub activity
+
+[![Public GitHub statistics and contribution calendar](assets/activity.svg)](https://github.com/mash-alt?tab=overview)
+
+<sub>Contributions cover the dates shown. Indexed commits include all years and come from [GitHub public commit search](https://github.com/search?q=author%3Amash-alt&type=commits).</sub>
 
 ## Contact
 

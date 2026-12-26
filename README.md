@@ -2,7 +2,9 @@
 
 I started in full-stack web development, building interfaces, APIs, and databases. My interest in how software interprets images and interacts with hardware led me into AI, machine learning, and embedded systems. I also explore cybersecurity through networking practice and capture-the-flag challenges.
 
-## Tech stack
+![Debug mode — a pixel cat chasing a bug](assets/debug.svg)
+
+## 🧰 Tech stack
 
 [![Python, PyTorch, OpenCV, FastAPI, TypeScript, React, Next.js, Three.js, Node.js, PostgreSQL, Arduino, C++, Docker and Linux](https://skillicons.dev/icons?i=python,pytorch,opencv,fastapi,ts,react,nextjs,threejs,nodejs,postgres,arduino,cpp,docker,linux&perline=14)](https://skillicons.dev)
 
@@ -26,12 +28,25 @@ I started in full-stack web development, building interfaces, APIs, and database
 
 </details>
 
-## GitHub activity
+## ⚡ GitHub activity
 
 [![Public GitHub statistics and contribution calendar](assets/activity.svg)](https://github.com/mash-alt?tab=overview)
 
 <sub>Contributions cover the dates shown. Indexed commits include all years and come from [GitHub public commit search](https://github.com/search?q=author%3Amash-alt&type=commits).</sub>
 
-## Contact
+## 📡 Contact
 
 [Email](mailto:moseszachfsabido@gmail.com) · [GitHub](https://github.com/mash-alt) · [Instagram](https://www.instagram.com/mashiro._.txu/) · [Facebook](https://www.facebook.com/ayaya032/) · Discord `smolayaya`
+
+<details>
+<summary>🚨 Do not press this button</summary>
+
+```text
+$ git blame
+
+ /\_/\
+( o.o )   I watched you write that line.
+ > ^ <    We both know it was you.
+```
+
+</details>

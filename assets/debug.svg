@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 76">
+<title>Debug mode: a pixel cat chases a bug across the page</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+#race{animation:run 11s linear infinite;animation-delay:-6s}
+#cat{animation:hop .48s steps(3) infinite}
+#bug{animation:fly .74s ease-in-out infinite}
+@keyframes run{from{transform:translateX(-160px)}to{transform:translateX(1090px)}}
+@keyframes hop{50%{transform:translateY(-8px)}}
+@keyframes fly{50%{transform:translateY(12px)}}
+}
+</style>
+<path stroke="#798fff" stroke-width="3" stroke-dasharray="5 10" d="M0 63H920"/>
+<g id="race" transform="translate(460 0)">
+<g id="cat">
+<path stroke="#ff619f" stroke-width="5" d="M-158 34H-25"/>
+<path stroke="#ffc85c" stroke-width="5" d="M-138 40H-25"/>
+<path stroke="#52e5ce" stroke-width="5" d="M-149 46H-25"/>
+<path stroke="#887bff" stroke-width="5" d="M-122 52H-25"/>
+<g transform="translate(-56 13) scale(3)" fill="#101526">
+<path d="M0 3h3v3h3V5h7V0h2v1h1v1h4V1h1V0h2v12h-2v4h-4v-2h-6v2H6v-6H3V9H1V7H0Z"/>
+<path fill="#62f5d2" d="M7 6h7V2h1v1h6V2h1v9h-2v4h-2v-2h-8v2H7V9H4V8H2V6h1v1h4Z"/>
+<path d="M15 5h1v2h-1zm5 0h1v2h-1zm-3 3h2v1h-2z"/>
+<path fill="#ff619f" d="M14 8h2v1h-2zm6 0h2v1h-2z"/>
+</g></g>
+<g id="bug" transform="translate(0 0)">
+<path stroke="#9983ff" stroke-width="4" d="M66 16l18 18m0-18L66 34M62 25h26"/>
+<rect x="68" y="15" width="14" height="20" rx="5" fill="#101526"/>
+<path fill="#ff619f" d="M69 22h5v11h-5zm7 0h5v11h-5z"/>
+<path fill="white" d="M71 17h2v2h-2zm6 0h2v2h-2z"/>
+</g></g></svg>

@@ -1,12 +1,12 @@
-﻿# Hi, I'm Mash
+# Hi, I'm Mash
 
 **Software developer working across full-stack web, AI and machine learning, embedded systems, and cybersecurity.**
 
-I started in full-stack web development, building interfaces, APIs, and databases. That foundation led me into AI and machine learning, especially computer vision, where I could build software that interprets what happens in the physical world. I’ve since expanded into embedded systems and IoT, and I build my cybersecurity skills through CTFs and hands-on networking practice.
+I started out building web apps from database to dashboard. I moved into machine learning and computer vision to tackle problems like recognizing assembly steps from video. Today I also work with embedded devices and explore cybersecurity through networking practice and capture-the-flag challenges.
 
 ## Featured project · WorkSight AI
 
-[WorkSight AI](https://github.com/mash-alt/vision-tracker-study) uses camera footage to help teams review a wire-harness assembly process. It follows operator movement, estimates the current assembly step, and connects cycle timing and review flags to the relevant footage.
+**WorkSight AI** uses camera footage to help teams review a wire-harness assembly process. It follows operator movement, estimates the current assembly step, and connects cycle timing and review flags to the relevant footage.
 
 The project brings together local computer vision, a FastAPI backend, and a React interface with live monitoring, recorded analysis, and a Three.js replay of the workstation.
 
@@ -35,4 +35,4 @@ Windows 11 with an NVIDIA laptop GPU, Python 3.12, Node.js managed with fnm, VS 
 
 ## Contact
 
-[Email](mailto:moseszachfsabido@gmail.com) · [GitHub](https://github.com/mash-alt) · [Instagram](https://www.instagram.com/mashiro._.txu/) · [Facebook](https://www.facebook.com/ayaya032/) · [Discord](https://discord.com/users/smolayaya)
+[Email](mailto:moseszachfsabido@gmail.com) · [GitHub](https://github.com/mash-alt) · [Instagram](https://www.instagram.com/mashiro._.txu/) · [Facebook](https://www.facebook.com/ayaya032/) · Discord `smolayaya`

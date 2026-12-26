@@ -2,13 +2,7 @@
 
 **Software developer working across full-stack web, AI and machine learning, embedded systems, and cybersecurity.**
 
-I started out building web apps from database to dashboard. I moved into machine learning and computer vision to tackle problems like recognizing assembly steps from video. Today I also work with embedded devices and explore cybersecurity through networking practice and capture-the-flag challenges.
-
-## Featured project · WorkSight AI
-
-**WorkSight AI** uses camera footage to help teams review a wire-harness assembly process. It follows operator movement, estimates the current assembly step, and connects cycle timing and review flags to the relevant footage.
-
-The project brings together local computer vision, a FastAPI backend, and a React interface with live monitoring, recorded analysis, and a Three.js replay of the workstation.
+I started in full-stack web development, building interfaces, APIs, and databases. My interest in how software interprets images and interacts with hardware led me into AI, machine learning, and embedded systems. I also explore cybersecurity through networking practice and capture-the-flag challenges.
 
 ## Tech stack
 
@@ -25,13 +19,6 @@ The project brings together local computer vision, a FastAPI backend, and a Reac
 | **Agentic engineering** | Claude Code, GitHub Copilot CLI, Codex, MCP, multi-agent orchestration, agent harnesses, guardrails |
 | **Cybersecurity** | Nmap, OpenVPN, capture-the-flag challenges (CTFs) |
 | **Other languages** | C, C++, C#, Java |
-
-<details>
-<summary>WorkSight development setup</summary>
-
-Windows 11 with an NVIDIA laptop GPU, Python 3.12, Node.js managed with fnm, VS Code, Chrome, the CVAT Docker stack, and Google Drive for media sharing.
-
-</details>
 
 ## Contact
 
